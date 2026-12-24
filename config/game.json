@@ -1,0 +1,12 @@
+{
+  "timeZone": "Asia/Shanghai",
+  "dailyPointsCap": 300,
+  "maxSlotsLimit": 6,
+  "grades": ["幼儿园", "一年级", "二年级", "三年级", "四年级", "五年级", "六年级"],
+  "tasks": [
+    { "id": "words", "title": "背 10 个新单词", "points": 30, "confirmBy": "家长" },
+    { "id": "mental-math", "title": "口算练习全部做对", "points": 50, "confirmBy": "老师" },
+    { "id": "reading", "title": "课外阅读 20 分钟", "points": 20, "confirmBy": "家长" },
+    { "id": "homework", "title": "按时交作业", "points": 20, "confirmBy": "老师" }
+  ]
+}

@@ -1,0 +1,609 @@
+/* 精灵蛋 动画关键帧（来自设计原型，可直接移植） */
+
+body{margin:0}
+
+a{color:#6E2BB8}
+a:hover{color:#2B2340}
+
+@keyframes wobble{0%,100%{transform:rotate(0)}
+15%{transform:rotate(-6deg)}
+30%{transform:rotate(5deg)}
+45%{transform:rotate(-3deg)}
+60%{transform:rotate(2deg)}
+75%{transform:rotate(0)}
+}
+
+.wob{transform-origin:50% 92%;animation:wobble 3.2s ease-in-out infinite}
+
+.shake{transform-origin:50% 92%;animation:wobble .7s linear infinite}
+
+@keyframes bob{0%,100%{transform:translateY(0)}
+50%{transform:translateY(-8px)}
+}
+
+.bob{animation:bob 2.4s ease-in-out infinite}
+
+@keyframes spin{to{transform:rotate(360deg)}
+}
+
+.spin{animation:spin 14s linear infinite}
+
+@keyframes pop{0%{transform:scale(.2);opacity:0}
+60%{transform:scale(1.15);opacity:1}
+100%{transform:scale(1);opacity:1}
+}
+
+.pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both}
+
+@keyframes flash{0%{opacity:.95}
+100%{opacity:0}
+}
+
+.flash{animation:flash 1.1s ease-out both}
+
+.card-hop:hover .wob{animation:wobble .6s linear infinite}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}
+}
+
+
+@keyframes cast{0%,100%{transform:translateY(0) scale(1)}
+30%{transform:translateY(-12px) scale(1.07)}
+}
+
+.casting{animation:cast .6s ease-out}
+
+@keyframes hit{0%,100%{transform:translateX(0)}
+20%{transform:translateX(-9px)}
+40%{transform:translateX(9px)}
+60%{transform:translateX(-5px)}
+80%{transform:translateX(4px)}
+}
+
+.hit{animation:hit .4s linear .65s 2}
+
+@keyframes boltFlick{0%,100%{opacity:0}
+8%,28%,48%{opacity:1}
+18%,38%{opacity:.15}
+}
+
+.fx-bolt{opacity:0;animation:boltFlick 1.1s linear .15s both}
+
+@keyframes screen{0%{opacity:0}
+12%{opacity:.55}
+100%{opacity:0}
+}
+
+.fx-screen{opacity:0;animation:screen 1.2s ease-out .2s both}
+
+@keyframes strike{0%{transform:scaleY(0);opacity:1}
+22%{transform:scaleY(1);opacity:1}
+70%{opacity:1}
+100%{transform:scaleY(1);opacity:0}
+}
+
+.fx-strike{transform-origin:50% 0;animation:strike 1.2s ease-out .2s both}
+
+@keyframes ring{0%{transform:scale(.2);opacity:.95}
+100%{transform:scale(2.1);opacity:0}
+}
+
+.fx-ring{animation:ring 1s ease-out both}
+
+@keyframes fly{0%{transform:translateX(0) scale(.5);opacity:0}
+10%{opacity:1}
+80%{transform:translateX(190px) scale(1.1);opacity:1}
+100%{transform:translateX(200px) scale(1.2);opacity:0}
+}
+
+.fx-fly{animation:fly .75s ease-in both}
+
+@keyframes burst{0%{transform:scale(.2);opacity:0}
+10%{opacity:1}
+100%{transform:scale(2.2);opacity:0}
+}
+
+.fx-burst{animation:burst .8s ease-out .65s both}
+
+@keyframes rise{0%{transform:scaleY(0);opacity:1}
+35%{transform:scaleY(1.1)}
+75%{opacity:1}
+100%{transform:scaleY(.9);opacity:0}
+}
+
+.fx-rise{transform-origin:50% 100%;animation:rise 1.2s ease-out both}
+
+@keyframes leaf{0%{transform:translate(0,0) rotate(0);opacity:0}
+10%{opacity:1}
+85%{opacity:1}
+100%{transform:translate(210px,-6px) rotate(900deg);opacity:0}
+}
+
+.fx-leaf{animation:leaf 1s ease-in both}
+
+@keyframes up{0%{transform:translateY(0);opacity:0}
+20%{opacity:1}
+100%{transform:translateY(-80px);opacity:0}
+}
+
+.fx-up{animation:up 1.3s ease-out both}
+
+
+@keyframes pulse{0%,100%{transform:scale(.88);opacity:.45}
+50%{transform:scale(1.05);opacity:.85}
+}
+
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+
+.orbit{animation:spin 3.6s linear infinite}
+
+.orbit-rev{animation:spin 5s linear infinite reverse}
+
+.spin-rev{animation:spin 18s linear infinite reverse}
+
+.spin-fast{animation:spin 6s linear infinite}
+
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.5)}
+50%{opacity:1;transform:scale(1.15)}
+}
+
+.twinkle{animation:twinkle 1.6s ease-in-out infinite}
+
+@keyframes hue{from{filter:blur(16px) hue-rotate(0deg)}
+to{filter:blur(16px) hue-rotate(360deg)}
+}
+
+.hue{animation:hue 5s linear infinite}
+
+@keyframes wingbeat{0%,100%{transform:scaleX(1)}
+50%{transform:scaleX(.86)}
+}
+
+.wingbeat{animation:wingbeat 1.8s ease-in-out infinite}
+
+
+@keyframes flyL{0%{transform:translateX(0) scale(.5);opacity:0}
+10%{opacity:1}
+85%{transform:translateX(480px) scale(1.1);opacity:1}
+100%{transform:translateX(500px) scale(1.3);opacity:0}
+}
+
+.fx-flyL{animation:flyL .7s ease-in both}
+
+@keyframes drawfade{0%{stroke-dashoffset:900;opacity:1}
+30%{stroke-dashoffset:0;opacity:1}
+45%{opacity:.25}
+55%{opacity:1}
+65%{opacity:.3}
+75%{opacity:1}
+100%{stroke-dashoffset:0;opacity:0}
+}
+
+.fx-draw{stroke-dasharray:900;animation:drawfade 1.3s ease-out both}
+
+@keyframes quake{0%,100%{transform:translate(0,0)}
+10%{transform:translate(-9px,4px)}
+20%{transform:translate(8px,-5px)}
+30%{transform:translate(-7px,-3px)}
+40%{transform:translate(6px,5px)}
+50%{transform:translate(-4px,2px)}
+60%{transform:translate(3px,-3px)}
+70%{transform:translate(-2px,2px)}
+}
+
+.quake{animation:quake .6s linear .6s}
+
+.quake-big{animation:quake .5s linear .9s 4}
+
+@keyframes darken{0%{opacity:0}
+15%{opacity:1}
+82%{opacity:1}
+100%{opacity:0}
+}
+
+.fx-dark{animation:darken var(--d) ease both}
+
+@keyframes circleIn{0%{transform:scale(0) rotate(0);opacity:0}
+22%{transform:scale(1) rotate(80deg);opacity:1}
+85%{opacity:1}
+100%{transform:scale(1.08) rotate(280deg);opacity:0}
+}
+
+.fx-circle{animation:circleIn var(--d) ease-out both}
+
+@keyframes slam{0%{transform:scale(3);opacity:0}
+10%{transform:scale(.94);opacity:1}
+16%{transform:scale(1)}
+85%{opacity:1}
+100%{opacity:0}
+}
+
+.fx-slam{animation:slam var(--d) ease-out both}
+
+@keyframes pillar{0%{transform:scaleX(0);opacity:0}
+18%{transform:scaleX(1);opacity:1}
+75%{opacity:1}
+100%{transform:scaleX(1.8);opacity:0}
+}
+
+.fx-pillar{animation:pillar 1.5s ease-out both}
+
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:0}
+10%{opacity:1}
+100%{transform:translateY(620px) rotate(540deg);opacity:0}
+}
+
+.fx-fall{animation:fall 2s linear both}
+
+@keyframes ascend{0%{transform:translateY(0)}
+18%,82%{transform:translateY(-40px) scale(1.06)}
+100%{transform:translateY(0)}
+}
+
+.ascend{animation:ascend 4s ease-in-out}
+
+@keyframes bigNum{0%{transform:scale(.3);opacity:0}
+12%{transform:scale(1.35);opacity:1}
+22%{transform:scale(1)}
+80%{opacity:1}
+100%{transform:translateY(-40px);opacity:0}
+}
+
+.fx-big{animation:bigNum 1.7s ease-out both}
+
+@keyframes ground{0%{transform:scale(0);opacity:0}
+20%{transform:scale(1);opacity:1}
+85%{opacity:1}
+100%{transform:scale(1.15);opacity:0}
+}
+
+.fx-ground{animation:ground 2.2s ease-out both}
+
+
+.mon-o,.mon-m,.mon-i{transform-origin:50% 100%}
+
+@keyframes zap{0%,100%{filter:none}
+10%,30%,50%,70%,90%{filter:brightness(2.2) saturate(0) drop-shadow(0 0 12px #FFE066)}
+20%,40%,60%,80%{filter:invert(1) hue-rotate(180deg) brightness(1.2) drop-shadow(0 0 10px #7FE3FF)}
+}
+
+@keyframes whiteflash{0%{filter:brightness(5) saturate(0)}
+100%{filter:none}
+}
+
+@keyframes char{0%{filter:brightness(.22) sepia(1)}
+70%{filter:brightness(.32) sepia(1)}
+100%{filter:none}
+}
+
+@keyframes burn{0%,100%{filter:none}
+15%,45%,75%{filter:sepia(1) saturate(4) hue-rotate(-20deg) brightness(1.2) drop-shadow(0 0 12px #FF7A45)}
+30%,60%,90%{filter:brightness(.4) sepia(1)}
+}
+
+@keyframes greenhit{0%,100%{filter:none}
+20%,60%{filter:sepia(1) hue-rotate(60deg) saturate(3) brightness(1.1)}
+40%,80%{filter:brightness(1.6)}
+}
+
+@keyframes glowW{0%{filter:brightness(1)}
+100%{filter:brightness(6) saturate(0) drop-shadow(0 0 24px #fff)}
+}
+
+@keyframes knock{0%{transform:translate(0,0) rotate(0)}
+15%{transform:translate(46px,-14px) rotate(12deg)}
+40%{transform:translate(34px,0) rotate(5deg)}
+100%{transform:translate(0,0) rotate(0)}
+}
+
+@keyframes knockS{0%{transform:translate(0,0)}
+20%{transform:translate(22px,-4px) rotate(6deg)}
+100%{transform:translate(0,0)}
+}
+
+@keyframes squash{0%{transform:scale(1,1)}
+15%{transform:scale(1.4,.5)}
+35%{transform:scale(.85,1.2)}
+55%{transform:scale(1.08,.92)}
+100%{transform:scale(1,1)}
+}
+
+@keyframes squashS{0%{transform:scale(1,1)}
+20%{transform:scale(1.15,.8)}
+100%{transform:scale(1,1)}
+}
+
+@keyframes jitter{0%,100%{transform:translateX(0)}
+25%{transform:translateX(-5px)}
+75%{transform:translateX(5px)}
+}
+
+@keyframes launch{0%{transform:translate(0,0) rotate(0)}
+30%{transform:translate(50px,-230px) rotate(220deg)}
+58%{transform:translate(80px,0) rotate(360deg)}
+66%{transform:translate(80px,0) rotate(360deg) scale(1.3,.6)}
+78%{transform:translate(80px,0) rotate(360deg) scale(1,1)}
+100%{transform:translate(0,0) rotate(360deg)}
+}
+
+@keyframes purify{0%{transform:translateY(0) rotate(0) scale(1)}
+45%{transform:translateY(-150px) rotate(360deg) scale(1)}
+75%{transform:translateY(-170px) rotate(720deg) scale(.45)}
+100%{transform:translateY(-170px) rotate(900deg) scale(0)}
+}
+
+@keyframes appear{from{opacity:0}
+to{opacity:1}
+}
+
+.fx-appear{opacity:0;animation:appear .15s linear both}
+
+@keyframes drain{from{width:100%}
+to{width:var(--to)}
+}
+
+.fx-drain{animation:drain .35s ease-out both}
+
+.fx-lag{animation:drain .9s ease-in both}
+
+@keyframes smoke{0%{transform:translateY(0) scale(.4);opacity:0}
+20%{opacity:.85}
+100%{transform:translateY(-100px) scale(1.7);opacity:0}
+}
+
+.fx-smoke{opacity:0;animation:smoke 1.3s ease-out both}
+
+@keyframes popIn{0%{transform:scale(.2);opacity:0}
+60%{transform:scale(1.18);opacity:1}
+100%{transform:scale(1);opacity:1}
+}
+
+.fx-popin{opacity:0;animation:popIn .45s cubic-bezier(.2,.9,.3,1.3) both}
+
+
+@keyframes soak{0%,100%{filter:none}
+20%,60%{filter:hue-rotate(180deg) saturate(2.4) brightness(1.1) drop-shadow(0 0 12px #3DA9FC)}
+40%,80%{filter:brightness(1.5)}
+}
+
+@keyframes freeze{0%{filter:none}
+12%{filter:brightness(1.7) saturate(.15) drop-shadow(0 0 14px #BDEFF7)}
+88%{filter:brightness(1.5) saturate(.2) drop-shadow(0 0 14px #BDEFF7)}
+100%{filter:none}
+}
+
+@keyframes holy{0%,100%{filter:none}
+20%,60%{filter:brightness(2.6) saturate(.3) drop-shadow(0 0 18px #FFF3C4)}
+40%,80%{filter:brightness(1.3)}
+}
+
+@keyframes curse{0%,100%{filter:none}
+20%,60%{filter:brightness(.45) hue-rotate(250deg) saturate(2.2) drop-shadow(0 0 14px #9B5DE5)}
+40%,80%{filter:brightness(.8)}
+}
+
+@keyframes clang{0%,100%{filter:none}
+15%,45%,75%{filter:brightness(2.4) saturate(0)}
+30%,60%,90%{filter:brightness(.9) drop-shadow(0 0 10px #FF6B3D)}
+}
+
+@keyframes psy{0%{filter:none}
+25%{filter:hue-rotate(90deg) drop-shadow(0 0 12px #4FD1C5)}
+50%{filter:hue-rotate(180deg) brightness(1.4)}
+75%{filter:hue-rotate(270deg) drop-shadow(0 0 12px #4FD1C5)}
+100%{filter:none}
+}
+
+@keyframes gust{0%,100%{filter:none}
+20%,60%{filter:blur(1.5px) brightness(1.3)}
+40%,80%{filter:blur(0) brightness(1.1)}
+}
+
+.rm3{animation:jitter .08s linear .15s 5}
+.ri3_fi{animation:burn .6s linear .15s}
+.ri3_gr{animation:greenhit .6s linear .15s}
+.ri3_th{animation:zap .6s linear .15s}
+.ri3_wa{animation:soak .6s linear .15s}
+.ri3_ic{animation:freeze .6s linear .15s}
+.ri3_li{animation:holy .6s linear .15s}
+.ri3_da{animation:curse .6s linear .15s}
+.ri3_st{animation:clang .6s linear .15s}
+.ri3_sp{animation:psy .6s linear .15s}
+.ri3_wi{animation:gust .6s linear .15s}
+.ro4{animation:knockS .7s ease-out .62s}
+.rm4{animation:squashS .4s ease-out .62s}
+.ri4_fi{animation:whiteflash .3s ease-out .62s}
+.ri4_gr{animation:whiteflash .3s ease-out .62s}
+.ri4_th{animation:whiteflash .3s ease-out .62s}
+.ri4_wa{animation:whiteflash .3s ease-out .62s}
+.ri4_ic{animation:whiteflash .3s ease-out .62s}
+.ri4_li{animation:whiteflash .3s ease-out .62s}
+.ri4_da{animation:whiteflash .3s ease-out .62s}
+.ri4_st{animation:whiteflash .3s ease-out .62s}
+.ri4_sp{animation:whiteflash .3s ease-out .62s}
+.ri4_wi{animation:whiteflash .3s ease-out .62s}
+.ro5{animation:knockS .7s ease-out 1.05s}
+.rm5{animation:jitter .07s linear .2s 12}
+.ri5_fi{animation:burn 1s linear .2s}
+.ri5_gr{animation:greenhit 1s linear .2s}
+.ri5_th{animation:zap 1s linear .2s}
+.ri5_wa{animation:soak 1s linear .2s}
+.ri5_ic{animation:freeze 1s linear .2s}
+.ri5_li{animation:holy 1s linear .2s}
+.ri5_da{animation:curse 1s linear .2s}
+.ri5_st{animation:clang 1s linear .2s}
+.ri5_sp{animation:psy 1s linear .2s}
+.ri5_wi{animation:gust 1s linear .2s}
+.ro6{animation:knock 1s ease-out 1.3s}
+.rm6{animation:jitter .07s linear .4s 14}
+.ri6_fi{animation:burn 1.2s linear .4s}
+.ri6_gr{animation:greenhit 1.2s linear .4s}
+.ri6_th{animation:zap 1.2s linear .4s}
+.ri6_wa{animation:soak 1.2s linear .4s}
+.ri6_ic{animation:freeze 1.2s linear .4s}
+.ri6_li{animation:holy 1.2s linear .4s}
+.ri6_da{animation:curse 1.2s linear .4s}
+.ri6_st{animation:clang 1.2s linear .4s}
+.ri6_sp{animation:psy 1.2s linear .4s}
+.ri6_wi{animation:gust 1.2s linear .4s}
+.ro7{animation:knock 1.3s ease-out .55s}
+.rm7{animation:squash .6s ease-out .42s}
+.dz7{opacity:0;animation:appear .15s linear 0.7s both}
+.ri7_fi{animation:whiteflash .2s linear .42s, char 1.5s linear .62s}
+.ri7_gr{animation:whiteflash .2s linear .42s, greenhit 1.5s linear .62s}
+.ri7_th{animation:whiteflash .2s linear .42s, char 1.5s linear .62s}
+.ri7_wa{animation:whiteflash .2s linear .42s, soak 1.5s linear .62s}
+.ri7_ic{animation:whiteflash .2s linear .42s, freeze 1.5s linear .62s}
+.ri7_li{animation:whiteflash .2s linear .42s, holy 1.5s linear .62s}
+.ri7_da{animation:whiteflash .2s linear .42s, curse 1.5s linear .62s}
+.ri7_st{animation:whiteflash .2s linear .42s, clang 1.5s linear .62s}
+.ri7_sp{animation:whiteflash .2s linear .42s, psy 1.5s linear .62s}
+.ri7_wi{animation:whiteflash .2s linear .42s, gust 1.5s linear .62s}
+.ro8{animation:knock 1.2s ease-out 1.35s}
+.rm8{animation:jitter .07s linear .05s 15, squash .6s ease-out 1.22s}
+.dz8{opacity:0;animation:appear .15s linear 1.6s both}
+.ri8_fi{animation:burn 1.1s linear .05s, whiteflash .2s linear 1.22s, char 1.4s linear 1.42s}
+.ri8_gr{animation:greenhit 1.1s linear .05s, whiteflash .2s linear 1.22s, greenhit 1.4s linear 1.42s}
+.ri8_th{animation:zap 1.1s linear .05s, whiteflash .2s linear 1.22s, char 1.4s linear 1.42s}
+.ri8_wa{animation:soak 1.1s linear .05s, whiteflash .2s linear 1.22s, soak 1.4s linear 1.42s}
+.ri8_ic{animation:freeze 1.1s linear .05s, whiteflash .2s linear 1.22s, freeze 1.4s linear 1.42s}
+.ri8_li{animation:holy 1.1s linear .05s, whiteflash .2s linear 1.22s, holy 1.4s linear 1.42s}
+.ri8_da{animation:curse 1.1s linear .05s, whiteflash .2s linear 1.22s, curse 1.4s linear 1.42s}
+.ri8_st{animation:clang 1.1s linear .05s, whiteflash .2s linear 1.22s, clang 1.4s linear 1.42s}
+.ri8_sp{animation:psy 1.1s linear .05s, whiteflash .2s linear 1.22s, psy 1.4s linear 1.42s}
+.ri8_wi{animation:gust 1.1s linear .05s, whiteflash .2s linear 1.22s, gust 1.4s linear 1.42s}
+.ro9{animation:launch 1.4s ease-in-out 1.9s}
+.rm9{animation:jitter .07s linear .5s 19, squash .5s ease-out 1.85s}
+.dz9{opacity:0;animation:appear .15s linear 2.8s both}
+.ri9_fi{animation:burn 1.3s linear .5s, whiteflash .2s linear 1.85s, char 1.5s linear 2.05s}
+.ri9_gr{animation:greenhit 1.3s linear .5s, whiteflash .2s linear 1.85s, greenhit 1.5s linear 2.05s}
+.ri9_th{animation:zap 1.3s linear .5s, whiteflash .2s linear 1.85s, char 1.5s linear 2.05s}
+.ri9_wa{animation:soak 1.3s linear .5s, whiteflash .2s linear 1.85s, soak 1.5s linear 2.05s}
+.ri9_ic{animation:freeze 1.3s linear .5s, whiteflash .2s linear 1.85s, freeze 1.5s linear 2.05s}
+.ri9_li{animation:holy 1.3s linear .5s, whiteflash .2s linear 1.85s, holy 1.5s linear 2.05s}
+.ri9_da{animation:curse 1.3s linear .5s, whiteflash .2s linear 1.85s, curse 1.5s linear 2.05s}
+.ri9_st{animation:clang 1.3s linear .5s, whiteflash .2s linear 1.85s, clang 1.5s linear 2.05s}
+.ri9_sp{animation:psy 1.3s linear .5s, whiteflash .2s linear 1.85s, psy 1.5s linear 2.05s}
+.ri9_wi{animation:gust 1.3s linear .5s, whiteflash .2s linear 1.85s, gust 1.5s linear 2.05s}
+.ro10{animation:purify 1.3s ease-in 2.3s forwards}
+.rm10{animation:jitter .07s linear .9s 18}
+.ri10_fi{animation:burn 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_gr{animation:greenhit 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_th{animation:zap 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_wa{animation:soak 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_ic{animation:freeze 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_li{animation:holy 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_da{animation:curse 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_st{animation:clang 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_sp{animation:psy 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.ri10_wi{animation:gust 1.3s linear .9s, glowW 1s ease-in 2.25s forwards}
+.dz-off{display:none}
+
+@keyframes arc{0%{transform:translate(0,0) scale(.6);opacity:0}
+10%{opacity:1}
+50%{transform:translate(95px,-70px) scale(1)}
+90%{opacity:1}
+100%{transform:translate(190px,0) scale(1.1);opacity:0}
+}
+
+.fx-arc{animation:arc .8s ease-in-out both}
+
+@keyframes bounce{0%{transform:translate(0,0);opacity:0}
+8%{opacity:1}
+25%{transform:translate(55px,-70px)}
+50%{transform:translate(110px,0)}
+72%{transform:translate(155px,-45px)}
+92%{opacity:1}
+100%{transform:translate(195px,0);opacity:0}
+}
+
+.fx-bounce{animation:bounce 1s linear both}
+
+@keyframes swarm{0%{transform:translate(0,0) scale(.6);opacity:0}
+10%{opacity:1}
+30%{transform:translate(60px,-30px) scale(1)}
+55%{transform:translate(120px,20px)}
+80%{transform:translate(175px,-15px);opacity:1}
+100%{transform:translate(205px,0) scale(1.2);opacity:0}
+}
+
+.fx-swarm{animation:swarm 1s ease-in-out both}
+
+@keyframes beam{0%{transform:scaleX(0);opacity:1}
+20%{transform:scaleX(1)}
+80%{opacity:1}
+100%{transform:scaleX(1);opacity:0}
+}
+
+.fx-beam{transform-origin:0 50%;animation:beam 1.1s ease-out both}
+
+@keyframes dropS{0%{transform:translateY(-60px);opacity:0}
+15%{opacity:1}
+85%{opacity:1}
+100%{transform:translateY(110px);opacity:0}
+}
+
+.fx-drop{animation:dropS .6s ease-in both}
+
+@keyframes tornado{0%{transform:translateX(0) scale(.5);opacity:0}
+15%{opacity:1}
+70%{transform:translateX(200px) scale(1.1);opacity:1}
+100%{transform:translateX(215px) scale(1.2);opacity:0}
+}
+
+.fx-tornado{animation:tornado 1.4s ease-in-out both}
+
+@keyframes wobx{0%,100%{transform:skewX(-8deg)}
+50%{transform:skewX(8deg)}
+}
+
+.wobx{animation:wobx .25s linear infinite}
+
+@keyframes bloom{0%{transform:scale(0) rotate(-90deg);opacity:0}
+30%{transform:scale(1.15) rotate(10deg);opacity:1}
+45%{transform:scale(1) rotate(0)}
+85%{opacity:1}
+100%{opacity:0}
+}
+
+.fx-bloom{animation:bloom 1.2s ease-out both}
+
+@keyframes spinfly{0%{transform:translateX(0) rotate(0) scale(.5);opacity:0}
+10%{opacity:1}
+85%{transform:translateX(185px) rotate(720deg) scale(1.1);opacity:1}
+100%{transform:translateX(195px) rotate(800deg) scale(1.3);opacity:0}
+}
+
+.fx-spinfly{animation:spinfly .8s ease-in both}
+
+@keyframes cloudIn{0%{transform:translateY(-30px);opacity:0}
+15%{transform:translateY(0);opacity:1}
+85%{opacity:1}
+100%{opacity:0}
+}
+
+.fx-cloud{animation:cloudIn 1.8s ease-out both}
+
+@keyframes wave{0%{transform:translateX(0) scale(.3,.6);opacity:0}
+15%{opacity:1}
+80%{transform:translateX(200px) scale(1.2,1);opacity:1}
+100%{transform:translateX(220px) scale(1.4,1);opacity:0}
+}
+
+.fx-wave{animation:wave .7s ease-in both}
+
+@keyframes moon{0%{opacity:0;transform:scale(.5)}
+20%{opacity:1;transform:scale(1)}
+80%{opacity:1}
+100%{opacity:0}
+}
+
+.fx-moon{animation:moon 1.6s ease-out both}
+
+@keyframes drawS{0%{stroke-dashoffset:300;opacity:1}
+40%{stroke-dashoffset:0;opacity:1}
+100%{stroke-dashoffset:0;opacity:0}
+}
+
+.fx-slash{stroke-dasharray:300;animation:drawS .6s ease-out both}
+

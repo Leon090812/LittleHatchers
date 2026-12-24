@@ -1,0 +1,301 @@
+{
+  "elements": {
+    "火": {
+      "main": "#FF6B3D",
+      "pale": "#FFE3D6",
+      "fx": [
+        "#FF7A45",
+        "#FFE27A",
+        "#C8331A"
+      ],
+      "hitTint": "burn"
+    },
+    "水": {
+      "main": "#2F8FE0",
+      "pale": "#DCEEFF",
+      "fx": [
+        "#3DA9FC",
+        "#BDE6FF",
+        "#1F5FAF"
+      ],
+      "hitTint": "soak"
+    },
+    "草": {
+      "main": "#3FAE5A",
+      "pale": "#DFF4E1",
+      "fx": [
+        "#5CC46F",
+        "#D4F27A",
+        "#2E8B47"
+      ],
+      "hitTint": "greenhit"
+    },
+    "雷": {
+      "main": "#F5B400",
+      "pale": "#FFF3C4",
+      "fx": [
+        "#FFE066",
+        "#FFFFFF",
+        "#3D7BFF"
+      ],
+      "hitTint": "zap"
+    },
+    "冰": {
+      "main": "#3BB8D0",
+      "pale": "#DDF6FA",
+      "fx": [
+        "#7FD3E6",
+        "#E9FBFE",
+        "#2B8FB0"
+      ],
+      "hitTint": "freeze"
+    },
+    "光": {
+      "main": "#FF6FA5",
+      "pale": "#FFE3EE",
+      "fx": [
+        "#FFE27A",
+        "#FFFFFF",
+        "#FFB020"
+      ],
+      "hitTint": "holy"
+    },
+    "暗": {
+      "main": "#7A4BD1",
+      "pale": "#EAE0FB",
+      "fx": [
+        "#9B5DE5",
+        "#E0C8FF",
+        "#4A2A8A"
+      ],
+      "hitTint": "curse"
+    },
+    "钢": {
+      "main": "#6F7E92",
+      "pale": "#E7EBF1",
+      "fx": [
+        "#C9D2DD",
+        "#FFFFFF",
+        "#FF6B3D"
+      ],
+      "hitTint": "clang"
+    },
+    "灵": {
+      "main": "#14A39A",
+      "pale": "#D6F3EF",
+      "fx": [
+        "#4FD1C5",
+        "#D6F3EF",
+        "#14A39A"
+      ],
+      "hitTint": "psy"
+    },
+    "风": {
+      "main": "#6C84F0",
+      "pale": "#E3E8FF",
+      "fx": [
+        "#AFC0FF",
+        "#FFFFFF",
+        "#6C84F0"
+      ],
+      "hitTint": "gust"
+    }
+  },
+  "rarity": {
+    "N": {
+      "bg": "#EEF0F3",
+      "text": "#4B5260"
+    },
+    "R": {
+      "bg": "#DCEEFF",
+      "text": "#165A9C"
+    },
+    "SR": {
+      "bg": "#F0E4FF",
+      "text": "#6E2BB8"
+    },
+    "SSR": {
+      "bg": "#FFF0C7",
+      "text": "#8A5200"
+    }
+  },
+  "ink": "#2B2340",
+  "ground": "#FFF8EC",
+  "fonts": {
+    "display": "ZCOOL KuaiLe",
+    "body": "Noto Sans SC"
+  },
+  "spiritFx": {
+    "2": {
+      "motif": "icon:heart",
+      "colors": [
+        "#FF7FAE",
+        "#FFE3EE",
+        "#3DA9FC"
+      ],
+      "noun": "爱心泡泡"
+    },
+    "3": {
+      "motif": "el:暗",
+      "colors": [
+        "#9B5DE5",
+        "#FFB3C1",
+        "#FF4D6D"
+      ],
+      "noun": "血月暗爪"
+    },
+    "4": {
+      "motif": "shape:vine",
+      "colors": [
+        "#5CC46F",
+        "#D4F27A",
+        "#2E8B47"
+      ],
+      "noun": "荆棘藤"
+    },
+    "5": {
+      "motif": "el:火",
+      "colors": [
+        "#FF7A45",
+        "#FFE27A",
+        "#C8331A"
+      ],
+      "noun": "火焰"
+    },
+    "6": {
+      "motif": "el:草",
+      "colors": [
+        "#5CC46F",
+        "#D4F27A",
+        "#2E8B47"
+      ],
+      "noun": "飞叶"
+    },
+    "7": {
+      "motif": "icon:flower",
+      "colors": [
+        "#FF8FBF",
+        "#FFE3EE",
+        "#FFD84A"
+      ],
+      "noun": "花朵"
+    },
+    "8": {
+      "motif": "el:冰",
+      "colors": [
+        "#7FD3E6",
+        "#E9FBFE",
+        "#2B8FB0"
+      ],
+      "noun": "冰锥"
+    },
+    "9": {
+      "motif": "icon:yinyang",
+      "colors": [
+        "#14A39A",
+        "#FFFFFF",
+        "#2B2340"
+      ],
+      "noun": "太极球"
+    },
+    "10": {
+      "motif": "shape:feather",
+      "colors": [
+        "#AFC0FF",
+        "#FFFFFF",
+        "#6C84F0"
+      ],
+      "noun": "仙鹤羽"
+    },
+    "11": {
+      "motif": "icon:paw",
+      "colors": [
+        "#7A4BD1",
+        "#E0C8FF",
+        "#4A2A8A"
+      ],
+      "noun": "暗影熊掌"
+    },
+    "12": {
+      "motif": "icon:fireball",
+      "colors": [
+        "#FF7A45",
+        "#FFE27A",
+        "#C8331A"
+      ],
+      "noun": "火球"
+    },
+    "13": {
+      "motif": "shape:beam",
+      "colors": [
+        "#FF6B3D",
+        "#FFF3C4",
+        "#C8331A"
+      ],
+      "noun": "熔核光束"
+    },
+    "14": {
+      "motif": "shape:goldsword",
+      "colors": [
+        "#FFD23F",
+        "#FFF3C4",
+        "#E54B4B"
+      ],
+      "noun": "神剑"
+    },
+    "15": {
+      "motif": "icon:snowflake",
+      "colors": [
+        "#7FD3E6",
+        "#FFFFFF",
+        "#6E7B91"
+      ],
+      "noun": "风雨雪"
+    },
+    "16": {
+      "motif": "icon:wool",
+      "colors": [
+        "#FFD23F",
+        "#FFF3C4",
+        "#FFB020"
+      ],
+      "noun": "金绒球"
+    },
+    "17": {
+      "motif": "icon:cube",
+      "colors": [
+        "#4FD1C5",
+        "#FFFFFF",
+        "#2F8FE0"
+      ],
+      "noun": "魔方块"
+    },
+    "18": {
+      "motif": "icon:snowball",
+      "colors": [
+        "#7FD3E6",
+        "#FFFFFF",
+        "#E54B4B"
+      ],
+      "noun": "雪球"
+    },
+    "19": {
+      "motif": "el:风",
+      "colors": [
+        "#AFC0FF",
+        "#FFFFFF",
+        "#6C84F0"
+      ],
+      "noun": "龙卷"
+    },
+    "20": {
+      "motif": "icon:bat",
+      "colors": [
+        "#9B5DE5",
+        "#E0C8FF",
+        "#4A2A8A"
+      ],
+      "noun": "蝙蝠"
+    }
+  }
+}

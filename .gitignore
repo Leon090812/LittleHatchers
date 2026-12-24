@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+# 小朋友的登记信息和学习记录，不进版本库
+server/data/

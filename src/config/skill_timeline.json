@@ -1,0 +1,147 @@
+[
+  {
+    "level": 3,
+    "durationMs": 1800,
+    "impactSec": 0.2,
+    "hpLeft": "85%",
+    "smokeSec": [],
+    "damage": 30,
+    "foe": "错题怪",
+    "screenShake": false,
+    "monsterAnim": {
+      "outer": "",
+      "middle": "jitter .08s linear .15s 5",
+      "inner": "zap .6s linear .15s",
+      "dizzyAtSec": null
+    },
+    "choreography": "放出几颗小小的{n}，轻轻碰一下错题怪。"
+  },
+  {
+    "level": 4,
+    "durationMs": 1900,
+    "impactSec": 0.65,
+    "hpLeft": "70%",
+    "smokeSec": [],
+    "damage": 60,
+    "foe": "错题怪",
+    "screenShake": false,
+    "monsterAnim": {
+      "outer": "knockS .7s ease-out .62s",
+      "middle": "squashS .4s ease-out .62s",
+      "inner": "whiteflash .3s ease-out .62s",
+      "dizzyAtSec": null
+    },
+    "choreography": "凝聚一颗大{n}扔出去，命中会炸开。"
+  },
+  {
+    "level": 5,
+    "durationMs": 2000,
+    "impactSec": 0.25,
+    "hpLeft": "55%",
+    "smokeSec": [],
+    "damage": 120,
+    "foe": "错题怪",
+    "screenShake": false,
+    "monsterAnim": {
+      "outer": "knockS .7s ease-out 1.05s",
+      "middle": "jitter .07s linear .2s 12",
+      "inner": "zap 1s linear .2s",
+      "dizzyAtSec": null
+    },
+    "choreography": "三道{n}同时落下，屏幕跟着一亮。"
+  },
+  {
+    "level": 6,
+    "durationMs": 2400,
+    "impactSec": 0.5,
+    "hpLeft": "40%",
+    "smokeSec": [
+      1.3
+    ],
+    "damage": 180,
+    "foe": "错题怪",
+    "screenShake": false,
+    "monsterAnim": {
+      "outer": "knock 1s ease-out 1.3s",
+      "middle": "jitter .07s linear .4s 14",
+      "inner": "zap 1.2s linear .4s",
+      "dizzyAtSec": null
+    },
+    "choreography": "{n}连成一串冲过去，再连环炸开。"
+  },
+  {
+    "level": 7,
+    "durationMs": 2600,
+    "impactSec": 0.45,
+    "hpLeft": "25%",
+    "smokeSec": [
+      0.6
+    ],
+    "damage": 300,
+    "foe": "错题大魔王",
+    "screenShake": true,
+    "monsterAnim": {
+      "outer": "knock 1.3s ease-out .55s",
+      "middle": "squash .6s ease-out .42s",
+      "inner": "whiteflash .2s linear .42s, char 1.5s linear .62s",
+      "dizzyAtSec": 0.7
+    },
+    "choreography": "巨大的{n}从天而降，三圈冲击波，画面都在抖。"
+  },
+  {
+    "level": 8,
+    "durationMs": 3000,
+    "impactSec": 1.25,
+    "hpLeft": "10%",
+    "smokeSec": [
+      1.42
+    ],
+    "damage": 500,
+    "foe": "错题大魔王",
+    "screenShake": true,
+    "monsterAnim": {
+      "outer": "knock 1.2s ease-out 1.35s",
+      "middle": "jitter .07s linear .05s 15, squash .6s ease-out 1.22s",
+      "inner": "zap 1.1s linear .05s, whiteflash .2s linear 1.22s, char 1.4s linear 1.42s",
+      "dizzyAtSec": 1.6
+    },
+    "choreography": "六道{n}把敌人困住，地面法环转起来，最后一记重击。"
+  },
+  {
+    "level": 9,
+    "durationMs": 3900,
+    "impactSec": 1.9,
+    "hpLeft": "0%",
+    "smokeSec": [
+      2.05,
+      2.75
+    ],
+    "damage": 888,
+    "foe": "错题大魔王",
+    "screenShake": true,
+    "monsterAnim": {
+      "outer": "launch 1.4s ease-in-out 1.9s",
+      "middle": "jitter .07s linear .5s 19, squash .5s ease-out 1.85s",
+      "inner": "zap 1.3s linear .5s, whiteflash .2s linear 1.85s, char 1.5s linear 2.05s",
+      "dizzyAtSec": 2.8
+    },
+    "choreography": "天色变暗，{e}系法阵展开，九道{n}依次落下，把魔王炸飞 K.O.！"
+  },
+  {
+    "level": 10,
+    "durationMs": 5400,
+    "impactSec": 2.3,
+    "hpLeft": "0%",
+    "smokeSec": [],
+    "damage": 9999,
+    "foe": "错题大魔王",
+    "screenShake": true,
+    "monsterAnim": {
+      "outer": "purify 1.3s ease-in 2.3s forwards",
+      "middle": "jitter .07s linear .9s 18",
+      "inner": "zap 1.3s linear .9s, glowW 1s ease-in 2.25s forwards",
+      "dizzyAtSec": null
+    },
+    "choreography": "双重法阵升起，招式名砸到屏幕上，十四道{n}加贯天光柱，终极一击 9999，把错题魔王净化成小精灵。"
+  }
+]

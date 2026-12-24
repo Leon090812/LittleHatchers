@@ -1,0 +1,982 @@
+[
+  {
+    "id": 1,
+    "slug": "thunder_beast",
+    "name": "闪电兽",
+    "element": "雷",
+    "rarity": "SSR",
+    "desc": "尾巴是一道闪电，跑起来带着噼啪电光",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小闪",
+      "小闪",
+      "闪电兽",
+      "闪电兽",
+      "雷霆闪电兽",
+      "雷翼闪电兽",
+      "雷帝",
+      "九天雷神"
+    ],
+    "skills": [
+      null,
+      null,
+      "噼啪电火花",
+      "静电弹",
+      "三叉雷击",
+      "连锁闪电",
+      "雷霆万钧",
+      "雷光牢笼",
+      "万雷天罚",
+      "九天雷神降临"
+    ],
+    "signatureSkill": "雷霆万钧",
+    "motif": "custom:bolt",
+    "assets": {
+      "egg": "eggs/egg_01_thunder_beast.svg",
+      "forms": [
+        "forms/01_thunder_beast/lv01.svg",
+        "forms/01_thunder_beast/lv02.svg",
+        "forms/01_thunder_beast/lv03.svg",
+        "forms/01_thunder_beast/lv04.svg",
+        "forms/01_thunder_beast/lv05.svg",
+        "forms/01_thunder_beast/lv06.svg",
+        "forms/01_thunder_beast/lv07.svg",
+        "forms/01_thunder_beast/lv08.svg",
+        "forms/01_thunder_beast/lv09.svg",
+        "forms/01_thunder_beast/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "slug": "heart_fish",
+    "name": "爱心小鱼",
+    "element": "水",
+    "rarity": "SR",
+    "desc": "会吐爱心泡泡，能治愈伙伴",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "心心",
+      "泡泡心鱼",
+      "爱心小鱼",
+      "深潮心鱼",
+      "爱心海灵",
+      "虹翼海灵",
+      "深海心后",
+      "万海之心"
+    ],
+    "skills": [
+      null,
+      null,
+      "泡泡弹",
+      "心水枪",
+      "漩涡冲击",
+      "潮汐护盾",
+      "巨浪心",
+      "深海漩涡",
+      "海神之怒",
+      "万海归心"
+    ],
+    "signatureSkill": "爱心泡泡雨",
+    "motif": "icon:heart",
+    "assets": {
+      "egg": "eggs/egg_02_heart_fish.svg",
+      "forms": [
+        "forms/02_heart_fish/lv01.svg",
+        "forms/02_heart_fish/lv02.svg",
+        "forms/02_heart_fish/lv03.svg",
+        "forms/02_heart_fish/lv04.svg",
+        "forms/02_heart_fish/lv05.svg",
+        "forms/02_heart_fish/lv06.svg",
+        "forms/02_heart_fish/lv07.svg",
+        "forms/02_heart_fish/lv08.svg",
+        "forms/02_heart_fish/lv09.svg",
+        "forms/02_heart_fish/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "demon_wolf",
+    "name": "恶魔狼",
+    "element": "暗",
+    "rarity": "SR",
+    "desc": "夜里出没的狼，尾巴弯成一道钩",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小影狼",
+      "影狼崽",
+      "恶魔狼",
+      "血月魔狼",
+      "夜王狼",
+      "魔翼狼",
+      "冥夜狼皇",
+      "永夜狼神"
+    ],
+    "skills": [
+      null,
+      null,
+      "暗影抓",
+      "影遁",
+      "狼暗袭",
+      "噩梦缠绕",
+      "暗夜狼",
+      "影之牢笼",
+      "永夜降临",
+      "虚空终焉"
+    ],
+    "signatureSkill": "血月三连爪",
+    "motif": "el:暗",
+    "assets": {
+      "egg": "eggs/egg_03_demon_wolf.svg",
+      "forms": [
+        "forms/03_demon_wolf/lv01.svg",
+        "forms/03_demon_wolf/lv02.svg",
+        "forms/03_demon_wolf/lv03.svg",
+        "forms/03_demon_wolf/lv04.svg",
+        "forms/03_demon_wolf/lv05.svg",
+        "forms/03_demon_wolf/lv06.svg",
+        "forms/03_demon_wolf/lv07.svg",
+        "forms/03_demon_wolf/lv08.svg",
+        "forms/03_demon_wolf/lv09.svg",
+        "forms/03_demon_wolf/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "forest_dino",
+    "name": "森林恐龙",
+    "element": "草",
+    "rarity": "R",
+    "desc": "背上长满藤蔓条纹的小恐龙",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小藤龙",
+      "藤龙宝宝",
+      "森林恐龙",
+      "荆棘龙",
+      "森林暴龙",
+      "翼叶龙",
+      "远古龙王",
+      "万木龙神"
+    ],
+    "skills": [
+      null,
+      null,
+      "叶片飞镖",
+      "藤鞭",
+      "藤花粉",
+      "荆棘之墙",
+      "森林藤",
+      "百花风暴",
+      "万木苏醒",
+      "生命之树"
+    ],
+    "signatureSkill": "荆棘缠绕",
+    "motif": "shape:vine",
+    "assets": {
+      "egg": "eggs/egg_04_forest_dino.svg",
+      "forms": [
+        "forms/04_forest_dino/lv01.svg",
+        "forms/04_forest_dino/lv02.svg",
+        "forms/04_forest_dino/lv03.svg",
+        "forms/04_forest_dino/lv04.svg",
+        "forms/04_forest_dino/lv05.svg",
+        "forms/04_forest_dino/lv06.svg",
+        "forms/04_forest_dino/lv07.svg",
+        "forms/04_forest_dino/lv08.svg",
+        "forms/04_forest_dino/lv09.svg",
+        "forms/04_forest_dino/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "flame_dragon",
+    "name": "烈焰火龙",
+    "element": "火",
+    "rarity": "SSR",
+    "desc": "蛋壳外包着一圈火焰，越学越旺",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "火苗宝",
+      "火苗宝",
+      "炎角龙",
+      "炎角龙",
+      "烈焰火龙",
+      "凤翼火龙",
+      "炎帝龙",
+      "太阳神龙"
+    ],
+    "skills": [
+      null,
+      null,
+      "小火苗",
+      "火花弹",
+      "火球爆破",
+      "爆炎连射",
+      "炎龙风暴",
+      "凤翼烈焰",
+      "熔岩天降",
+      "太阳耀斑"
+    ],
+    "signatureSkill": "炎龙风暴",
+    "motif": "el:火",
+    "assets": {
+      "egg": "eggs/egg_05_flame_dragon.svg",
+      "forms": [
+        "forms/05_flame_dragon/lv01.svg",
+        "forms/05_flame_dragon/lv02.svg",
+        "forms/05_flame_dragon/lv03.svg",
+        "forms/05_flame_dragon/lv04.svg",
+        "forms/05_flame_dragon/lv05.svg",
+        "forms/05_flame_dragon/lv06.svg",
+        "forms/05_flame_dragon/lv07.svg",
+        "forms/05_flame_dragon/lv08.svg",
+        "forms/05_flame_dragon/lv09.svg",
+        "forms/05_flame_dragon/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "slug": "leaf_sprite",
+    "name": "草木精灵",
+    "element": "草",
+    "rarity": "N",
+    "desc": "一片小叶子，第一只伙伴的好选择",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "叶芽",
+      "叶芽",
+      "草木精灵",
+      "草木精灵",
+      "森之守护",
+      "花翼守护",
+      "森林之王",
+      "世界树之灵"
+    ],
+    "skills": [
+      null,
+      null,
+      "阳光充能",
+      "种子弹",
+      "旋叶飞刃",
+      "藤蔓缠绕",
+      "森之治愈",
+      "百花领域",
+      "万木参天",
+      "世界树绽放"
+    ],
+    "signatureSkill": "旋叶飞刃",
+    "motif": "el:草",
+    "assets": {
+      "egg": "eggs/egg_06_leaf_sprite.svg",
+      "forms": [
+        "forms/06_leaf_sprite/lv01.svg",
+        "forms/06_leaf_sprite/lv02.svg",
+        "forms/06_leaf_sprite/lv03.svg",
+        "forms/06_leaf_sprite/lv04.svg",
+        "forms/06_leaf_sprite/lv05.svg",
+        "forms/06_leaf_sprite/lv06.svg",
+        "forms/06_leaf_sprite/lv07.svg",
+        "forms/06_leaf_sprite/lv08.svg",
+        "forms/06_leaf_sprite/lv09.svg",
+        "forms/06_leaf_sprite/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "slug": "blossom_baby",
+    "name": "腾花宝宝",
+    "element": "草",
+    "rarity": "R",
+    "desc": "头顶开着一朵小花，飘在云朵里",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "花苞",
+      "花朵宝宝",
+      "腾花宝宝",
+      "樱云花灵",
+      "腾花仙子",
+      "花翼仙子",
+      "百花女王",
+      "花神"
+    ],
+    "skills": [
+      null,
+      null,
+      "叶片飞镖",
+      "藤鞭",
+      "花花粉",
+      "荆棘之墙",
+      "森林花",
+      "百花风暴",
+      "万木苏醒",
+      "生命之树"
+    ],
+    "signatureSkill": "百花绽放",
+    "motif": "icon:flower",
+    "assets": {
+      "egg": "eggs/egg_07_blossom_baby.svg",
+      "forms": [
+        "forms/07_blossom_baby/lv01.svg",
+        "forms/07_blossom_baby/lv02.svg",
+        "forms/07_blossom_baby/lv03.svg",
+        "forms/07_blossom_baby/lv04.svg",
+        "forms/07_blossom_baby/lv05.svg",
+        "forms/07_blossom_baby/lv06.svg",
+        "forms/07_blossom_baby/lv07.svg",
+        "forms/07_blossom_baby/lv08.svg",
+        "forms/07_blossom_baby/lv09.svg",
+        "forms/07_blossom_baby/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "slug": "frost_armor",
+    "name": "冰雪战甲",
+    "element": "冰",
+    "rarity": "SR",
+    "desc": "穿着冰晶铠甲的守护者",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小冰晶",
+      "冰晶宝宝",
+      "冰雪战甲",
+      "寒霜战甲",
+      "冰雪骑士",
+      "冰翼骑士",
+      "冰雪圣骑",
+      "永冻战神"
+    ],
+    "skills": [
+      null,
+      null,
+      "冰晶弹",
+      "霜冻冰",
+      "冰锥雨",
+      "寒冰护甲",
+      "暴风雪",
+      "冰封冰",
+      "绝对零度",
+      "永冻神域"
+    ],
+    "signatureSkill": "冰锥坠落",
+    "motif": "el:冰",
+    "assets": {
+      "egg": "eggs/egg_08_frost_armor.svg",
+      "forms": [
+        "forms/08_frost_armor/lv01.svg",
+        "forms/08_frost_armor/lv02.svg",
+        "forms/08_frost_armor/lv03.svg",
+        "forms/08_frost_armor/lv04.svg",
+        "forms/08_frost_armor/lv05.svg",
+        "forms/08_frost_armor/lv06.svg",
+        "forms/08_frost_armor/lv07.svg",
+        "forms/08_frost_armor/lv08.svg",
+        "forms/08_frost_armor/lv09.svg",
+        "forms/08_frost_armor/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "slug": "taiji_panda",
+    "name": "太极熊猫",
+    "element": "灵",
+    "rarity": "SSR",
+    "desc": "黑白太极护身，以静制动",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "团团",
+      "太极团团",
+      "太极熊猫",
+      "阴阳熊猫",
+      "太极宗师",
+      "太极灵翼",
+      "太极熊王",
+      "太极神尊"
+    ],
+    "skills": [
+      null,
+      null,
+      "灵光弹",
+      "太极护盾",
+      "念力冲击",
+      "灵魂共鸣",
+      "太极结界",
+      "天地灵阵",
+      "万象归一",
+      "太虚神光"
+    ],
+    "signatureSkill": "太极推手",
+    "motif": "icon:yinyang",
+    "assets": {
+      "egg": "eggs/egg_09_taiji_panda.svg",
+      "forms": [
+        "forms/09_taiji_panda/lv01.svg",
+        "forms/09_taiji_panda/lv02.svg",
+        "forms/09_taiji_panda/lv03.svg",
+        "forms/09_taiji_panda/lv04.svg",
+        "forms/09_taiji_panda/lv05.svg",
+        "forms/09_taiji_panda/lv06.svg",
+        "forms/09_taiji_panda/lv07.svg",
+        "forms/09_taiji_panda/lv08.svg",
+        "forms/09_taiji_panda/lv09.svg",
+        "forms/09_taiji_panda/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "slug": "cloud_crane",
+    "name": "祥云鹤",
+    "element": "风",
+    "rarity": "SR",
+    "desc": "踩着祥云飞翔的仙鹤",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小云鹤",
+      "云鹤宝宝",
+      "祥云鹤",
+      "青云鹤",
+      "仙鹤",
+      "九霄鹤",
+      "鹤仙王",
+      "万云鹤神"
+    ],
+    "skills": [
+      null,
+      null,
+      "风刃",
+      "疾风云",
+      "旋风斩",
+      "风之翼",
+      "龙卷云",
+      "苍穹风暴",
+      "九天罡风",
+      "风神降临"
+    ],
+    "signatureSkill": "鹤羽风暴",
+    "motif": "shape:feather",
+    "assets": {
+      "egg": "eggs/egg_10_cloud_crane.svg",
+      "forms": [
+        "forms/10_cloud_crane/lv01.svg",
+        "forms/10_cloud_crane/lv02.svg",
+        "forms/10_cloud_crane/lv03.svg",
+        "forms/10_cloud_crane/lv04.svg",
+        "forms/10_cloud_crane/lv05.svg",
+        "forms/10_cloud_crane/lv06.svg",
+        "forms/10_cloud_crane/lv07.svg",
+        "forms/10_cloud_crane/lv08.svg",
+        "forms/10_cloud_crane/lv09.svg",
+        "forms/10_cloud_crane/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "slug": "dark_bear",
+    "name": "黑暗熊",
+    "element": "暗",
+    "rarity": "R",
+    "desc": "锯齿大嘴，其实胆子很小",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小暗熊",
+      "暗熊宝宝",
+      "黑暗熊",
+      "暗夜熊",
+      "魔熊",
+      "暗翼魔熊",
+      "暗夜熊王",
+      "深渊熊神"
+    ],
+    "skills": [
+      null,
+      null,
+      "暗影抓",
+      "影遁",
+      "熊暗袭",
+      "噩梦缠绕",
+      "暗夜熊",
+      "影之牢笼",
+      "永夜降临",
+      "虚空终焉"
+    ],
+    "signatureSkill": "暗影震地",
+    "motif": "icon:paw",
+    "assets": {
+      "egg": "eggs/egg_11_dark_bear.svg",
+      "forms": [
+        "forms/11_dark_bear/lv01.svg",
+        "forms/11_dark_bear/lv02.svg",
+        "forms/11_dark_bear/lv03.svg",
+        "forms/11_dark_bear/lv04.svg",
+        "forms/11_dark_bear/lv05.svg",
+        "forms/11_dark_bear/lv06.svg",
+        "forms/11_dark_bear/lv07.svg",
+        "forms/11_dark_bear/lv08.svg",
+        "forms/11_dark_bear/lv09.svg",
+        "forms/11_dark_bear/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "slug": "fire_master",
+    "name": "火焰大师",
+    "element": "火",
+    "rarity": "R",
+    "desc": "身边围着一圈小火球",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小火星",
+      "火星宝宝",
+      "火焰大师",
+      "炎魔导师",
+      "烈焰法王",
+      "炎翼法王",
+      "炎之大贤者",
+      "火神"
+    ],
+    "skills": [
+      null,
+      null,
+      "火星弹",
+      "炎烈焰",
+      "爆炎拳",
+      "火焰护盾",
+      "炎爆炎",
+      "烈焰领域",
+      "天火燎原",
+      "焚天神焰"
+    ],
+    "signatureSkill": "七星火球",
+    "motif": "icon:fireball",
+    "assets": {
+      "egg": "eggs/egg_12_fire_master.svg",
+      "forms": [
+        "forms/12_fire_master/lv01.svg",
+        "forms/12_fire_master/lv02.svg",
+        "forms/12_fire_master/lv03.svg",
+        "forms/12_fire_master/lv04.svg",
+        "forms/12_fire_master/lv05.svg",
+        "forms/12_fire_master/lv06.svg",
+        "forms/12_fire_master/lv07.svg",
+        "forms/12_fire_master/lv08.svg",
+        "forms/12_fire_master/lv09.svg",
+        "forms/12_fire_master/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "slug": "blaze_mech",
+    "name": "烈焰机甲",
+    "element": "钢",
+    "rarity": "R",
+    "desc": "钢铁外壳，心口有能量核心",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小螺丝",
+      "机甲宝宝",
+      "烈焰机甲",
+      "熔核机甲",
+      "重装机甲",
+      "飞翼机甲",
+      "机甲统帅",
+      "机甲神"
+    ],
+    "skills": [
+      null,
+      null,
+      "铁拳",
+      "机甲重击",
+      "钢铁冲撞",
+      "合金护甲",
+      "机甲光炮",
+      "能量风暴",
+      "超载核心",
+      "钢铁神威"
+    ],
+    "signatureSkill": "熔核光炮",
+    "motif": "shape:beam",
+    "assets": {
+      "egg": "eggs/egg_13_blaze_mech.svg",
+      "forms": [
+        "forms/13_blaze_mech/lv01.svg",
+        "forms/13_blaze_mech/lv02.svg",
+        "forms/13_blaze_mech/lv03.svg",
+        "forms/13_blaze_mech/lv04.svg",
+        "forms/13_blaze_mech/lv05.svg",
+        "forms/13_blaze_mech/lv06.svg",
+        "forms/13_blaze_mech/lv07.svg",
+        "forms/13_blaze_mech/lv08.svg",
+        "forms/13_blaze_mech/lv09.svg",
+        "forms/13_blaze_mech/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "slug": "war_dragon",
+    "name": "战神龙",
+    "element": "光",
+    "rarity": "SSR",
+    "desc": "头戴火焰王冠的龙族战神",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小战龙",
+      "战龙宝宝",
+      "战神龙",
+      "金鳞战龙",
+      "战神龙王",
+      "圣翼战龙",
+      "天将龙帝",
+      "战神"
+    ],
+    "skills": [
+      null,
+      null,
+      "闪光弹",
+      "治愈龙",
+      "圣光冲击",
+      "光之护盾",
+      "圣光龙",
+      "天使之翼",
+      "神圣审判",
+      "万丈光芒"
+    ],
+    "signatureSkill": "天降神剑",
+    "motif": "shape:goldsword",
+    "assets": {
+      "egg": "eggs/egg_14_war_dragon.svg",
+      "forms": [
+        "forms/14_war_dragon/lv01.svg",
+        "forms/14_war_dragon/lv02.svg",
+        "forms/14_war_dragon/lv03.svg",
+        "forms/14_war_dragon/lv04.svg",
+        "forms/14_war_dragon/lv05.svg",
+        "forms/14_war_dragon/lv06.svg",
+        "forms/14_war_dragon/lv07.svg",
+        "forms/14_war_dragon/lv08.svg",
+        "forms/14_war_dragon/lv09.svg",
+        "forms/14_war_dragon/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "slug": "weather_master",
+    "name": "天气大师",
+    "element": "冰",
+    "rarity": "SR",
+    "desc": "晴天、雪花、乌云随心切换",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小云朵",
+      "晴雨宝宝",
+      "天气大师",
+      "风暴大师",
+      "四季法师",
+      "天翼法师",
+      "天候之主",
+      "天气之神"
+    ],
+    "skills": [
+      null,
+      null,
+      "冰晶弹",
+      "霜冻天气",
+      "冰锥雨",
+      "寒冰护甲",
+      "暴风雪",
+      "冰封天气",
+      "绝对零度",
+      "永冻神域"
+    ],
+    "signatureSkill": "呼风唤雨",
+    "motif": "icon:snowflake",
+    "assets": {
+      "egg": "eggs/egg_15_weather_master.svg",
+      "forms": [
+        "forms/15_weather_master/lv01.svg",
+        "forms/15_weather_master/lv02.svg",
+        "forms/15_weather_master/lv03.svg",
+        "forms/15_weather_master/lv04.svg",
+        "forms/15_weather_master/lv05.svg",
+        "forms/15_weather_master/lv06.svg",
+        "forms/15_weather_master/lv07.svg",
+        "forms/15_weather_master/lv08.svg",
+        "forms/15_weather_master/lv09.svg",
+        "forms/15_weather_master/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "slug": "golden_sheep",
+    "name": "金绒云羊",
+    "element": "光",
+    "rarity": "R",
+    "desc": "毛茸茸像一朵金色的云",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小绒球",
+      "绒绒羊",
+      "金绒云羊",
+      "金角云羊",
+      "金羊",
+      "云翼金羊",
+      "金羊王",
+      "金羊神"
+    ],
+    "skills": [
+      null,
+      null,
+      "闪光弹",
+      "治愈羊",
+      "圣光冲击",
+      "光之护盾",
+      "圣光羊",
+      "天使之翼",
+      "神圣审判",
+      "万丈光芒"
+    ],
+    "signatureSkill": "金绒弹弹球",
+    "motif": "icon:wool",
+    "assets": {
+      "egg": "eggs/egg_16_golden_sheep.svg",
+      "forms": [
+        "forms/16_golden_sheep/lv01.svg",
+        "forms/16_golden_sheep/lv02.svg",
+        "forms/16_golden_sheep/lv03.svg",
+        "forms/16_golden_sheep/lv04.svg",
+        "forms/16_golden_sheep/lv05.svg",
+        "forms/16_golden_sheep/lv06.svg",
+        "forms/16_golden_sheep/lv07.svg",
+        "forms/16_golden_sheep/lv08.svg",
+        "forms/16_golden_sheep/lv09.svg",
+        "forms/16_golden_sheep/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "slug": "mind_cube",
+    "name": "开智魔方",
+    "element": "灵",
+    "rarity": "N",
+    "desc": "每转一下，就变聪明一点",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小方块",
+      "魔方宝宝",
+      "开智魔方",
+      "智慧魔方",
+      "魔方博士",
+      "飞翼魔方",
+      "魔方贤者",
+      "智慧之神"
+    ],
+    "skills": [
+      null,
+      null,
+      "灵光弹",
+      "智护盾",
+      "念力冲击",
+      "灵魂共鸣",
+      "智结界",
+      "天地灵阵",
+      "万象归一",
+      "太虚神光"
+    ],
+    "signatureSkill": "魔方方块雨",
+    "motif": "icon:cube",
+    "assets": {
+      "egg": "eggs/egg_17_mind_cube.svg",
+      "forms": [
+        "forms/17_mind_cube/lv01.svg",
+        "forms/17_mind_cube/lv02.svg",
+        "forms/17_mind_cube/lv03.svg",
+        "forms/17_mind_cube/lv04.svg",
+        "forms/17_mind_cube/lv05.svg",
+        "forms/17_mind_cube/lv06.svg",
+        "forms/17_mind_cube/lv07.svg",
+        "forms/17_mind_cube/lv08.svg",
+        "forms/17_mind_cube/lv09.svg",
+        "forms/17_mind_cube/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "slug": "snow_courier",
+    "name": "雪人信使",
+    "element": "冰",
+    "rarity": "N",
+    "desc": "帮你把好消息送到家",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小雪球",
+      "雪球宝宝",
+      "雪人信使",
+      "冰雪邮差",
+      "雪原信使",
+      "雪翼信使",
+      "冰雪使者王",
+      "雪神使"
+    ],
+    "skills": [
+      null,
+      null,
+      "冰晶弹",
+      "霜冻雪",
+      "冰锥雨",
+      "寒冰护甲",
+      "暴风雪",
+      "冰封雪",
+      "绝对零度",
+      "永冻神域"
+    ],
+    "signatureSkill": "雪球快递",
+    "motif": "icon:snowball",
+    "assets": {
+      "egg": "eggs/egg_18_snow_courier.svg",
+      "forms": [
+        "forms/18_snow_courier/lv01.svg",
+        "forms/18_snow_courier/lv02.svg",
+        "forms/18_snow_courier/lv03.svg",
+        "forms/18_snow_courier/lv04.svg",
+        "forms/18_snow_courier/lv05.svg",
+        "forms/18_snow_courier/lv06.svg",
+        "forms/18_snow_courier/lv07.svg",
+        "forms/18_snow_courier/lv08.svg",
+        "forms/18_snow_courier/lv09.svg",
+        "forms/18_snow_courier/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "slug": "wind_hound",
+    "name": "巨狼犬",
+    "element": "风",
+    "rarity": "R",
+    "desc": "像风一样快的大狗狗",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小风犬",
+      "风犬宝宝",
+      "巨狼犬",
+      "疾风犬",
+      "风暴狼犬",
+      "风翼神犬",
+      "天狼王",
+      "风神犬"
+    ],
+    "skills": [
+      null,
+      null,
+      "风刃",
+      "疾风风",
+      "旋风斩",
+      "风之翼",
+      "龙卷风",
+      "苍穹风暴",
+      "九天罡风",
+      "风神降临"
+    ],
+    "signatureSkill": "疾风龙卷",
+    "motif": "el:风",
+    "assets": {
+      "egg": "eggs/egg_19_wind_hound.svg",
+      "forms": [
+        "forms/19_wind_hound/lv01.svg",
+        "forms/19_wind_hound/lv02.svg",
+        "forms/19_wind_hound/lv03.svg",
+        "forms/19_wind_hound/lv04.svg",
+        "forms/19_wind_hound/lv05.svg",
+        "forms/19_wind_hound/lv06.svg",
+        "forms/19_wind_hound/lv07.svg",
+        "forms/19_wind_hound/lv08.svg",
+        "forms/19_wind_hound/lv09.svg",
+        "forms/19_wind_hound/lv10.svg"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "slug": "shadow_bat",
+    "name": "暗影蝙蝠",
+    "element": "暗",
+    "rarity": "R",
+    "desc": "张开翅膀就隐入影子里",
+    "formNames": [
+      "精灵蛋",
+      "蛋壳裂开",
+      "小影蝠",
+      "影蝠宝宝",
+      "暗影蝙蝠",
+      "夜影蝙蝠",
+      "暗夜蝠王",
+      "暗月蝠翼",
+      "暗影蝠皇",
+      "夜之神"
+    ],
+    "skills": [
+      null,
+      null,
+      "暗影抓",
+      "影遁",
+      "影暗袭",
+      "噩梦缠绕",
+      "暗夜影",
+      "影之牢笼",
+      "永夜降临",
+      "虚空终焉"
+    ],
+    "signatureSkill": "蝙蝠群袭",
+    "motif": "icon:bat",
+    "assets": {
+      "egg": "eggs/egg_20_shadow_bat.svg",
+      "forms": [
+        "forms/20_shadow_bat/lv01.svg",
+        "forms/20_shadow_bat/lv02.svg",
+        "forms/20_shadow_bat/lv03.svg",
+        "forms/20_shadow_bat/lv04.svg",
+        "forms/20_shadow_bat/lv05.svg",
+        "forms/20_shadow_bat/lv06.svg",
+        "forms/20_shadow_bat/lv07.svg",
+        "forms/20_shadow_bat/lv08.svg",
+        "forms/20_shadow_bat/lv09.svg",
+        "forms/20_shadow_bat/lv10.svg"
+      ]
+    }
+  }
+]

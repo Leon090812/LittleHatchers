@@ -1,0 +1,255 @@
+[
+  {
+    "spiritId": 1,
+    "name": "雷霆万钧",
+    "unlockLevel": 7,
+    "impactSec": 0.45,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "15%",
+    "smokeSec": [
+      0.6
+    ],
+    "desc": "从天而降的超级雷击，带三圈冲击波，一次清掉一整页错题。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 2,
+    "name": "爱心泡泡雨",
+    "unlockLevel": 7,
+    "impactSec": 0.6,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "50%",
+    "smokeSec": [],
+    "desc": "吐出一串爱心泡泡，轻轻飘过去，在错题怪身上啵啵炸开。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 3,
+    "name": "血月三连爪",
+    "unlockLevel": 7,
+    "impactSec": 0.2,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "40%",
+    "smokeSec": [],
+    "desc": "血月升起，三道暗影爪连续划过。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 4,
+    "name": "荆棘缠绕",
+    "unlockLevel": 7,
+    "impactSec": 0.3,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "45%",
+    "smokeSec": [],
+    "desc": "地面钻出三根荆棘藤，把错题怪缠住。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 5,
+    "name": "炎龙风暴",
+    "unlockLevel": 7,
+    "impactSec": 0.3,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "30%",
+    "smokeSec": [
+      0.5,
+      1.0
+    ],
+    "desc": "错题怪脚下升起三道火柱，持续灼烧。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 6,
+    "name": "旋叶飞刃",
+    "unlockLevel": 7,
+    "impactSec": 0.8,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "65%",
+    "smokeSec": [],
+    "desc": "卷起一阵旋转的叶片，连续打中多次。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 7,
+    "name": "百花绽放",
+    "unlockLevel": 7,
+    "impactSec": 0.9,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "55%",
+    "smokeSec": [],
+    "desc": "花瓣风暴飞过去，在错题怪身上开出一朵朵花。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 8,
+    "name": "冰锥坠落",
+    "unlockLevel": 7,
+    "impactSec": 0.5,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "35%",
+    "smokeSec": [],
+    "desc": "五根冰锥从天而降，再冻上一圈寒霜。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 9,
+    "name": "太极推手",
+    "unlockLevel": 7,
+    "impactSec": 0.7,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "40%",
+    "smokeSec": [],
+    "desc": "推出一颗旋转的太极球，黑白光圈一层层荡开。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 10,
+    "name": "鹤羽风暴",
+    "unlockLevel": 7,
+    "impactSec": 0.8,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "55%",
+    "smokeSec": [],
+    "desc": "仙鹤羽毛化成风暴，头顶还飘来一朵祥云。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 11,
+    "name": "暗影震地",
+    "unlockLevel": 7,
+    "impactSec": 0.6,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "30%",
+    "smokeSec": [
+      0.8
+    ],
+    "desc": "一拳砸地，暗影冲击波贴着地面冲过去。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 12,
+    "name": "七星火球",
+    "unlockLevel": 7,
+    "impactSec": 0.65,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "35%",
+    "smokeSec": [
+      1.0
+    ],
+    "desc": "七颗火球连发，最后一起炸开。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 13,
+    "name": "熔核光炮",
+    "unlockLevel": 7,
+    "impactSec": 0.45,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "25%",
+    "smokeSec": [
+      1.1
+    ],
+    "desc": "胸口能量核心充能，射出一道熔核光炮。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 14,
+    "name": "天降神剑",
+    "unlockLevel": 7,
+    "impactSec": 0.45,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "10%",
+    "smokeSec": [
+      0.6
+    ],
+    "desc": "一把金色神剑从天上插下来，震出两圈金光。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 15,
+    "name": "呼风唤雨",
+    "unlockLevel": 7,
+    "impactSec": 0.3,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "45%",
+    "smokeSec": [],
+    "desc": "招来一朵乌云，下雨下雪还打雷。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 16,
+    "name": "金绒弹弹球",
+    "unlockLevel": 7,
+    "impactSec": 0.9,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "60%",
+    "smokeSec": [],
+    "desc": "三颗金绒球蹦蹦跳跳弹过去。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 17,
+    "name": "魔方方块雨",
+    "unlockLevel": 7,
+    "impactSec": 0.4,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "40%",
+    "smokeSec": [],
+    "desc": "五颜六色的魔方块哗啦啦砸下来。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 18,
+    "name": "雪球快递",
+    "unlockLevel": 7,
+    "impactSec": 0.7,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "50%",
+    "smokeSec": [],
+    "desc": "先扔三个雪球，最后一封爱心信件准确送达。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 19,
+    "name": "疾风龙卷",
+    "unlockLevel": 7,
+    "impactSec": 0.9,
+    "heavy": true,
+    "multiHit": false,
+    "hpLeft": "40%",
+    "smokeSec": [],
+    "desc": "卷起一阵龙卷风，把错题怪吹得团团转。",
+    "durationMs": 2300
+  },
+  {
+    "spiritId": 20,
+    "name": "蝙蝠群袭",
+    "unlockLevel": 7,
+    "impactSec": 0.7,
+    "heavy": false,
+    "multiHit": true,
+    "hpLeft": "45%",
+    "smokeSec": [],
+    "desc": "一群小蝙蝠扑过去，再发出三圈超声波。",
+    "durationMs": 2300
+  }
+]
