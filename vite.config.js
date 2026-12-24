@@ -22,6 +22,10 @@ export default defineConfig(({ mode }) => ({
     fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/server/data/**'] },
   },
   // 字体按字符集拆成很多小文件，不内联，按需加载
-  build: { outDir: mode === 'demo' ? 'dist-demo' : 'dist', assetsDir: 'build', assetsInlineLimit: 0 },
+  build: {
+    outDir: mode === 'demo' ? 'dist-demo' : 'dist', assetsDir: 'build', assetsInlineLimit: 0,
+    // GitHub Pages 在国内较慢：演示版把所有页面打进一个文件，打开后切换菜单不用再等下载
+    ...(mode === 'demo' && { cssCodeSplit: false, rolldownOptions: { output: { codeSplitting: false } } }),
+  },
   preview: { host: '127.0.0.1' },
 }))
