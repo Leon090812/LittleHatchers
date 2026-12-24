@@ -2,7 +2,7 @@
 // 开盲盒：全屏，适合投屏给孩子看
 import { computed, ref } from 'vue'
 import { api, useAction } from '../lib/api.js'
-import { levels, spiritOf, spirits, thresholdsOf } from '../lib/catalog.js'
+import { asset, levels, spiritOf, spirits, thresholdsOf } from '../lib/catalog.js'
 import AppDialog from './AppDialog.vue'
 import RarityTag from './RarityTag.vue'
 
@@ -37,7 +37,7 @@ const rateRows = Object.entries(levels.box.rates).reverse().map(([rarity, rate])
     <template v-if="!pull">
       <h2 class="title">{{ child.nickname }}的盲盒</h2>
       <p class="dim">现有 {{ child.balance }} 积分 · 再开 {{ child.pityLeft }} 次必得 SR 以上</p>
-      <div class="gift" :class="busy ? 'shake' : 'bob'"><img src="/assets/ui/giftbox.svg" alt="盲盒" /></div>
+      <div class="gift" :class="busy ? 'shake' : 'bob'"><img :src="asset('ui/giftbox.svg')" alt="盲盒" /></div>
       <p v-if="error" class="err" role="alert">{{ error }}</p>
       <button type="button" class="btn btn-big" :disabled="busy || child.balance < cost" @click="open">{{ busy ? '盲盒打开中…' : `开启盲盒 · ${cost} 积分` }}</button>
       <div class="row">
@@ -53,7 +53,7 @@ const rateRows = Object.entries(levels.box.rates).reverse().map(([rarity, rate])
       <p class="hint">恭喜{{ child.nickname }}获得一枚精灵蛋！</p>
       <div class="prize">
         <svg class="spin rays" viewBox="-200 -200 400 400" aria-hidden="true"><polygon v-for="a in rays" :key="a" points="0,0 -22,-200 22,-200" fill="#FFD84A" opacity=".18" :transform="`rotate(${a})`" /></svg>
-        <img class="pop egg" :src="`/assets/${won.assets.egg}`" :alt="`${won.name}的精灵蛋`" />
+        <img class="pop egg" :src="asset(won.assets.egg)" :alt="`${won.name}的精灵蛋`" />
       </div>
       <RarityTag class="pop big-tag" :rarity="won.rarity" />
       <h2 class="won">{{ won.name }}</h2>

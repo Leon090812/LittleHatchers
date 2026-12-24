@@ -1,19 +1,6 @@
 // 小朋友、孵蛋、积分、盲盒的规则。只改传进来的数据，落盘由 store 负责。
-import { randomInt, randomUUID } from 'node:crypto'
-import { readFile } from 'node:fs/promises'
+// 静态演示版在浏览器里也用这份代码，所以不引用 Node 专有的模块。
 import { MAX_LEVEL, dayOf, drawSpirit, isHighRarity, levelOf } from '../shared/rules.js'
-
-const json = async (rel) =>
-  JSON.parse((await readFile(new URL(rel, import.meta.url), 'utf8')).replace(/^\uFEFF/, ''))
-
-export const loadConfig = async () => {
-  const [game, spirits, levels] = await Promise.all([
-    json('../config/game.json'),
-    json('../src/config/spirits.json'),
-    json('../src/config/levels.json'),
-  ])
-  return { game, spirits, levels }
-}
 
 export class GameError extends Error {
   constructor(status, message) {
@@ -22,7 +9,8 @@ export class GameError extends Error {
   }
 }
 
-const secureRandom = () => randomInt(0, 2 ** 32) / 2 ** 32
+const randomUUID = () => crypto.randomUUID()
+const secureRandom = () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32
 
 /** 去掉首尾空格并限制长度的必填文字。 */
 export function textFrom(value, label, max) {

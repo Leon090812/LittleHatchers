@@ -3,7 +3,7 @@
 // 时长、命中、血量、烟雾、受击全部读 skill_timeline.json / signature_skills.json；
 // 出招的画面片段由 scripts/sync-design.mjs 从设计原型提取（src/generated/fx）。
 import { computed, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
-import { palette, signatureOf, SIGNATURE_LEVEL, spiritOf, timelineOf } from '../lib/catalog.js'
+import { asset, palette, signatureOf, SIGNATURE_LEVEL, spiritOf, timelineOf } from '../lib/catalog.js'
 import SpiritFigure from './SpiritFigure.vue'
 
 const props = defineProps({
@@ -132,7 +132,7 @@ const px = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, `${v}
           <div class="fill mon-o" :style="anim(timing.outer)">
             <div class="fill mon-m foe" :style="anim(timing.middle)">
               <div class="mon-i" :style="anim(timing.inner)">
-                <img :src="boss ? '/assets/effects/misc/boss.svg' : '/assets/effects/misc/monster.svg'" :width="boss ? 200 : signature ? 110 : 140" :alt="boss ? '错题大魔王' : '错题怪'" draggable="false" />
+                <img :src="asset(`effects/misc/${boss ? 'boss' : 'monster'}.svg`)" :width="boss ? 200 : signature ? 110 : 140" :alt="boss ? '错题大魔王' : '错题怪'" draggable="false" />
               </div>
             </div>
             <div v-if="playing && !still && timing.dizzyAt != null" class="fill fx-appear" :style="{ animationDelay: `${timing.dizzyAt}s` }" aria-hidden="true">

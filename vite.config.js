@@ -10,7 +10,9 @@ const api = () => ({
   },
 })
 
-export default defineConfig({
+// 静态演示版（--mode demo）发布在 GitHub Pages 的 /LittleHatchers/ 下面
+export default defineConfig(({ mode }) => ({
+  base: mode === 'demo' ? '/LittleHatchers/' : '/',
   plugins: [vue(), api()],
   // 数据文件在项目目录里：不让它触发热更新，也不让 Vite 把它当静态文件发出去
   server: {
@@ -20,5 +22,6 @@ export default defineConfig({
     fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/server/data/**'] },
   },
   // 字体按字符集拆成很多小文件，不内联，按需加载
-  build: { assetsDir: 'build', assetsInlineLimit: 0 },
-})
+  build: { outDir: mode === 'demo' ? 'dist-demo' : 'dist', assetsDir: 'build', assetsInlineLimit: 0 },
+  preview: { host: '127.0.0.1' },
+}))

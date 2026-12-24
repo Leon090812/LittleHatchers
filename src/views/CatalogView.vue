@@ -4,14 +4,14 @@ import AppDialog from '../components/AppDialog.vue'
 import ElementTag from '../components/ElementTag.vue'
 import RarityTag from '../components/RarityTag.vue'
 import { useData } from '../lib/api.js'
-import { FIRST_SKILL_LEVEL, formatNumber, levels, palette, spiritNo, spirits, thresholdsOf } from '../lib/catalog.js'
+import { asset, FIRST_SKILL_LEVEL, formatNumber, levels, palette, spiritNo, spirits, thresholdsOf } from '../lib/catalog.js'
 import { isPhone } from '../lib/screen.js'
 
 const picked = ref(null)
 // 有小朋友养到破壳以后，才能从这里看它的技能
 const { data } = useData('/children')
 const hatched = (s) => data.value?.bestLevels?.[s.id] >= FIRST_SKILL_LEVEL
-const png = (s) => `/assets/${s.assets.egg.replace(/\.svg$/, '.png')}`
+const png = (s) => asset(s.assets.egg.replace(/\.svg$/, '.png'))
 /** 单只概率 = 稀有度概率 ÷ 该档精灵数 */
 const chance = (s) => (levels.box.rates[s.rarity] / spirits.filter((x) => x.rarity === s.rarity).length).toFixed(2)
 </script>

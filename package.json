@@ -10,6 +10,8 @@
     "dev": "vite",
     "demo": "node scripts/demo.mjs",
     "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "preview:demo": "vite preview --mode demo",
     "start": "node server/index.js",
     "test": "node --test",
     "sync:design": "node scripts/sync-design.mjs"

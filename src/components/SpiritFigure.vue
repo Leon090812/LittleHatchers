@@ -2,7 +2,7 @@
 // 一只精灵：光环层 + 形态图 + 前景粒子层。宽度由外层决定，内部全部按比例缩放。
 import { computed } from 'vue'
 import auras from '../generated/auras.json'
-import { levels, spiritOf } from '../lib/catalog.js'
+import { asset, levels, spiritOf } from '../lib/catalog.js'
 
 const props = defineProps({
   spiritId: { type: Number, required: true },
@@ -17,7 +17,7 @@ const props = defineProps({
 const spirit = computed(() => spiritOf(props.spiritId))
 const src = computed(() => {
   const path = spirit.value.assets.forms[props.level - 1]
-  return `/assets/${props.png ? path.replace(/\.svg$/, '.png') : path}`
+  return asset(props.png ? path.replace(/\.svg$/, '.png') : path)
 })
 // 形态图画布 260×260，造型本体宽 200（蛋宽 160），四周留了翅膀外扩的边。
 // 这里换算成占舞台的百分比，让本体落在地面线（舞台底部往上 4%）上。

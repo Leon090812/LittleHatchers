@@ -1,6 +1,8 @@
 import { onMounted, onUnmounted, ref } from 'vue'
 
 export async function api(method, path, body) {
+  // 静态演示版没有后台，接口在浏览器里跑；正式打包时这一行会被去掉
+  if (import.meta.env.MODE === 'demo') return (await import('../demo/backend.js')).call(method, path, body)
   let res
   try {
     res = await fetch(`/api${path}`, {

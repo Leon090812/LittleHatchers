@@ -1,8 +1,9 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory, createWebHistory } from 'vue-router'
 import OverviewView from './views/OverviewView.vue'
 
 export const router = createRouter({
-  history: createWebHistory(),
+  // 静态网站没有后台帮忙转到 index.html，用 # 路由，刷新子页面才不会 404
+  history: import.meta.env.MODE === 'demo' ? createWebHashHistory() : createWebHistory(),
   scrollBehavior: (to, from, saved) => saved ?? { top: 0 },
   routes: [
     { path: '/', component: OverviewView, meta: { title: '孵蛋总览' } },

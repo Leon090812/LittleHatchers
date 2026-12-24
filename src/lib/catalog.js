@@ -6,6 +6,9 @@ import spirits from '../config/spirits.json'
 
 export { levels, palette, spirits }
 
+/** public/assets 里的图片地址；发布到子路径时自动带上前缀。 */
+export const asset = (path) => `${import.meta.env.BASE_URL}assets/${path}`
+
 const byId = new Map(spirits.map((s) => [s.id, s]))
 export const spiritOf = (id) => byId.get(id)
 export const thresholdsOf = (spirit) => levels.thresholds[spirit.rarity]

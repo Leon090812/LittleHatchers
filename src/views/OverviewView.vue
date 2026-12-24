@@ -7,7 +7,7 @@ import PointsDialog from '../components/PointsDialog.vue'
 import SlotDialog from '../components/SlotDialog.vue'
 import SpiritFigure from '../components/SpiritFigure.vue'
 import { useData } from '../lib/api.js'
-import { formatNumber, spiritOf, thresholdsOf, tierName } from '../lib/catalog.js'
+import { asset, formatNumber, spiritOf, thresholdsOf, tierName } from '../lib/catalog.js'
 import { progressOf } from '../../shared/rules.js'
 
 const { data, error, reload } = useData('/overview')
@@ -86,7 +86,7 @@ async function onPlayed() {
     <p v-if="error" class="error" role="alert">{{ error }} <button type="button" class="btn" @click="reload">重试</button></p>
 
     <section v-if="data && !phase" class="panel empty">
-      <img src="/assets/ui/giftbox.svg" width="130" alt="" />
+      <img :src="asset('ui/giftbox.svg')" width="130" alt="" />
       <h2 class="subtitle">现在没有进行中的阶段</h2>
       <p class="soft">{{ data.hasChildren ? '新建一个阶段，选好小朋友和每日任务，点「开始阶段」后这里就会列出全部小朋友的孵化槽。' : '先登记小朋友，再新建一个阶段。' }}</p>
       <RouterLink v-if="!data.hasChildren" to="/children" class="btn btn-main">去登记小朋友</RouterLink>

@@ -1,7 +1,7 @@
 // 阶段：草稿 → 进行中 → 已结束，同时只有一个进行中。
-import { randomUUID } from 'node:crypto'
 import { GameError, addHatch, drawStarter, findChild, intFrom, textFrom } from './game.js'
 
+const randomUUID = () => crypto.randomUUID()
 const DAY = /^\d{4}-\d{2}-\d{2}$/
 const isDay = (v) => typeof v === 'string' && DAY.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().startsWith(v)
 

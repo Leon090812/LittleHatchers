@@ -13,6 +13,7 @@
 | `npm install` | 安装依赖 |
 | `npm run dev` | 开发，页面和接口一起启动 |
 | `npm run demo` | 演示模式：一个进行中的阶段和 12 位演示小朋友（“演示孵化”用 10 积分养蛋就破壳，“演示满级”有全部 20 只），用单独的 `server/data/demo.json`，每次启动重置 |
+| `npm run build:demo` | 打包静态演示版到 `dist-demo/`，用于 GitHub Pages；`npm run preview:demo` 可在本机查看 |
 | `npm run build` 然后 `npm start` | 正式运行，默认 http://127.0.0.1:3000 |
 | `npm test` | 规则和存储测试 |
 
@@ -52,6 +53,7 @@
 
 - `src/` 页面和组件；`src/config/`、`src/generated/`、`src/styles/animations.css`、`public/assets/` 由 `npm run sync:design` 从素材包生成，不要手改
 - `shared/rules.js` 升级、概率、切日等规则，前后端共用
-- `server/` 接口：`game.js` 积分、孵化槽、盲盒，`phases.js` 阶段和任务，`views.js` 各页面的数据，`store.js` 读写 JSON 文件，`upgrade.js` 旧数据升级
+- `src/demo/` 静态演示版：虚构的小朋友，接口在浏览器里跑，改动只存在访问者自己的浏览器。`.github/workflows/static.yml` 负责打包并发布，只发布打包结果
+- `server/` 接口：`routes.js` 全部接口，`config.js` 读配置，`seed.js` 演示数据，`game.js` 积分、孵化槽、盲盒，`phases.js` 阶段和任务，`views.js` 各页面的数据，`store.js` 读写 JSON 文件，`upgrade.js` 旧数据升级
 - `src/components/BattleStage.vue` 技能舞台。命中、血量、烟雾、受击、总时长读 JSON；招式画面本身的节奏来自设计原型片段，
   如果改了 `impactSec`，原型里的画面也要一起改并重新同步
